@@ -1,0 +1,43 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.198.77.111
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1779400396667
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1779400566156
+  login: 1779397619883
+  kits:
+    tools: 1779116052148
+    firework: 1779116096979
+    mykit: 1779131086405
+money: '-11'
+last-account-name: Darkanas1992013
+logoutlocation:
+  world: e7ead1a4-a771-4b22-b43b-8ed275684709
+  world-name: world
+  x: 159.53215069844632
+  y: 107.0
+  z: -163.02557636084177
+  yaw: 82.19851684570312
+  pitch: 38.4003791809082
+lastlocation:
+  world: e7ead1a4-a771-4b22-b43b-8ed275684709
+  world-name: world
+  x: 157.16297572569766
+  y: 66.0
+  z: -217.44951948514415
+  yaw: 3.448760986328125
+  pitch: 27.450231552124023

@@ -1,0 +1,3 @@
+command /afk:
+    trigger:
+        execute player command "warp afk"

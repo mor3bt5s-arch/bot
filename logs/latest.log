@@ -1,0 +1,1001 @@
+[18:58:12] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.2+10-LTS; Microsoft Microsoft-13053558) on Linux 6.8.0-1044-azure (amd64)
+[18:58:12] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) for Minecraft 1.21.11
+[18:58:12] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[18:58:14] [ServerMain/INFO]: [PluginInitializerManager] Initialized 25 plugins
+[18:58:14] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+ - FancyHolograms (2.10.0)
+[18:58:14] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (24):
+ - AxShulkers (1.23.0), CataMines (2.5.11), CrazyEnchantments (2.7.2), Enchantments_plus (4.0.5), Essentials (2.22.0-dev+112-5baf239), ExcellentCrates (6.6.1), GMusic (2.2.2), HubThat (10.1.184), ItemEdit (3.7.8), ItemTag (3.7.5), LPC (3.7.1), LuckPerms (5.5.45), Multiverse-Core (5.6.2), NexEngine (2.2.12), PlaceholderAPI (2.12.2), ServersNPC (5.3), Shopkeepers (2.26.1), Skript (2.12.2), TAB (6.0.2), Vault (1.7.3-b131), ViaVersion (5.9.1), WorldEdit (7.4.3+7515-78babeb), WorldGuard (7.0.16+2355-f7fded2), skRayFall (1.9.30)
+[18:58:18] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[18:58:20] [ServerMain/INFO]: Loaded 1470 recipes
+[18:58:20] [ServerMain/INFO]: Loaded 1584 advancements
+[18:58:20] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[18:58:21] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 671.2ms
+[18:58:21] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[18:58:21] [Server thread/INFO]: Loading properties
+[18:58:21] [Server thread/INFO]: This server is running Paper version 1.21.11-132-ver/1.21.11@c5eb079 (2026-05-11T11:43:09Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[18:58:21] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[18:58:21] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:58:21] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:58:22] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[18:58:22] [Server thread/INFO]: Default game type: SURVIVAL
+[18:58:22] [Server thread/INFO]: Generating keypair
+[18:58:22] [Server thread/INFO]: Starting Minecraft server on *:25565
+[18:58:22] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[18:58:22] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[18:58:22] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins/.paper-remapped/ExcellentCrates-6.6.1.jar' in 'plugins/.paper-remapped'
+org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins: [nightcore]. Please download and install these plugins to run 'ExcellentCrates'.
+	at io.papermc.paper.plugin.entrypoint.strategy.modern.ModernPluginLoadingStrategy.loadProviders(ModernPluginLoadingStrategy.java:82) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at io.papermc.paper.plugin.storage.SimpleProviderStorage.enter(SimpleProviderStorage.java:38) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at io.papermc.paper.plugin.entrypoint.LaunchEntryPointHandler.enter(LaunchEntryPointHandler.java:39) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at org.bukkit.craftbukkit.CraftServer.loadPlugins(CraftServer.java:555) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:320) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1253) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loading 5 libraries... please wait
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-api/4.20.0/adventure-api-4.20.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-key/4.20.0/adventure-key-4.20.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/org/jetbrains/annotations/26.0.2/annotations-26.0.2.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-platform-bukkit/4.3.4/adventure-platform-bukkit-4.3.4.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-platform-api/4.3.4/adventure-platform-api-4.3.4.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-text-serializer-bungeecord/4.3.4/adventure-text-serializer-bungeecord-4.3.4.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-nbt/4.13.1/adventure-nbt-4.13.1.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-text-serializer-gson-legacy-impl/4.13.1/adventure-text-serializer-gson-legacy-impl-4.13.1.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-platform-facet/4.3.4/adventure-platform-facet-4.3.4.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-platform-viaversion/4.3.4/adventure-platform-viaversion-4.3.4.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-text-minimessage/4.20.0/adventure-text-minimessage-4.20.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-text-serializer-gson/4.20.0/adventure-text-serializer-gson-4.20.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-text-serializer-json/4.20.0/adventure-text-serializer-json-4.20.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/option/1.1.0/option-1.1.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/com/google/code/gson/gson/2.8.0/gson-2.8.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-text-serializer-commons/4.20.0/adventure-text-serializer-commons-4.20.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [ItemEdit] Loaded library /workspaces/bot/libraries/net/kyori/adventure-text-serializer-legacy/4.20.0/adventure-text-serializer-legacy-4.20.0.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [NexEngine] Loading 2 libraries... please wait
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [NexEngine] Loaded library /workspaces/bot/libraries/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [NexEngine] Loaded library /workspaces/bot/libraries/org/slf4j/slf4j-api/2.0.0-alpha1/slf4j-api-2.0.0-alpha1.jar
+[18:58:23] [Server thread/INFO]: [SpigotLibraryLoader] [NexEngine] Loaded library /workspaces/bot/libraries/it/unimi/dsi/fastutil/8.5.11/fastutil-8.5.11.jar
+[18:58:23] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.9.1
+[18:58:23] [Server thread/INFO]: [ViaVersion] ViaVersion 5.9.1 is now loaded. Registering protocol transformers and injecting...
+[18:58:24] [Via-Mappingloader-1/INFO]: [ViaVersion] Loading block connection mappings ...
+[18:58:24] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.45
+[18:58:25] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[18:58:25] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
+[18:58:25] [Server thread/INFO]: [WorldEdit] Loading server plugin WorldEdit v7.4.3+7515-78babeb
+[18:58:25] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@26e2accd]
+[18:58:25] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.2
+[18:58:25] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.16+2355-f7fded2
+[18:58:25] [Server thread/INFO]: [ItemEdit] Loading server plugin ItemEdit v3.7.8
+[18:58:25] [Server thread/INFO]: [Skript] Loading server plugin Skript v2.12.2
+[18:58:25] [Server thread/INFO]: [CoreLogging] Loading server plugin Multiverse-Core v5.6.2
+[18:58:25] [Server thread/INFO]: [NexEngine] Loading server plugin NexEngine v2.2.12
+[18:58:25] [Server thread/INFO]: [ServersNPC] Loading server plugin ServersNPC v5.3
+[18:58:25] [Server thread/INFO]: [Enchantments_plus] Loading server plugin Enchantments_plus v4.0.5
+[18:58:26] [Server thread/INFO]: [CataMines] Loading server plugin CataMines v2.5.11
+[18:58:26] [Server thread/INFO]: [TAB] Loading server plugin TAB v6.0.2
+[18:58:26] [Server thread/INFO]: [AxShulkers] Loading server plugin AxShulkers v1.23.0
+[18:58:26] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.22.0-dev+112-5baf239
+[18:58:26] [Server thread/INFO]: [FancyHolograms] Loading server plugin FancyHolograms v2.10.0
+[18:58:26] [Server thread/INFO]: [ItemTag] Loading server plugin ItemTag v3.7.5
+[18:58:26] [Server thread/INFO]: [GMusic] Loading server plugin GMusic v2.2.2
+[18:58:26] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully loaded FancyHolograms version 2.10.0
+[18:58:26] [Server thread/INFO]: [CrazyEnchantments] Loading server plugin CrazyEnchantments v2.7.2
+[18:58:26] [Server thread/INFO]: [skRayFall] Loading server plugin skRayFall v1.9.30
+[18:58:26] [Server thread/INFO]: [Shopkeepers] Loading server plugin Shopkeepers v2.26.1
+[18:58:26] [Server thread/INFO]: [Shopkeepers] Compatibility provider loaded: 1_21_R9_paper
+[18:58:26] [Server thread/INFO]: [Shopkeepers] Loading config.
+[18:58:26] [Server thread/INFO]: [Shopkeepers] Loading language file: language-en-default.yml
+[18:58:26] [Server thread/INFO]: [Shopkeepers] Registering WorldGuard flag 'allow-shop'.
+[18:58:26] [Server thread/INFO]: [Shopkeepers] Registering defaults.
+[18:58:26] [Server thread/INFO]: [Shopkeepers] Loaded all plugin classes (359 ms).
+[18:58:26] [Server thread/INFO]: [HubThat] Loading server plugin HubThat v10.1.184
+[18:58:26] [Server thread/INFO]: [LPC] Loading server plugin LPC v3.7.1
+[18:58:26] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[18:58:26] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.45
+[18:58:27] [Server thread/INFO]:         __    
+[18:58:27] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.45
+[18:58:27] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[18:58:27] [Server thread/INFO]: 
+[18:58:27] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[18:58:27] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[18:58:27] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[18:58:27] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1221ms)
+[18:58:27] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[18:58:28] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[18:58:28] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[18:58:28] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[18:58:28] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[18:58:28] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.4.3+7515-78babeb
+[18:58:28] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[18:58:28] [Server thread/INFO]: WEPIF: Vault detected! Using Vault for permissions
+[18:58:28] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v1_21_11.PaperweightAdapter as the Bukkit adapter
+[18:58:28] [Server thread/INFO]: [NexEngine] Enabling NexEngine v2.2.12
+[18:58:28] [Server thread/INFO]: [NexEngine] Seems like we have Paper based fork here...
+[18:58:28] [Server thread/WARN]: [NexEngine] ==================================
+[18:58:28] [Server thread/WARN]: [NexEngine] WARNING: You're running an outdated/deprecated server version (Unknown)!
+[18:58:28] [Server thread/WARN]: [NexEngine] Support for this version will be dropped soon.
+[18:58:28] [Server thread/WARN]: [NexEngine] Please, upgrade your server to at least 1.18.2.
+[18:58:28] [Server thread/WARN]: [NexEngine] ==================================
+[18:58:28] [Server thread/INFO]: [NexEngine] Successfully hooked with LuckPerms permissions
+[18:58:28] [Server thread/INFO]: [NexEngine] Successfully hooked with EssentialsX Economy economy
+[18:58:28] [Server thread/INFO]: [NexEngine] Successfully hooked with LuckPerms chat
+[18:58:28] [Server thread/INFO]: [NexEngine] Plugin loaded in 76 ms!
+[18:58:28] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:58:28] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:58:28] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:58:28] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:58:28] [Server thread/INFO]: Preparing level "world"
+[18:58:28] [Server thread/INFO]: [ca.spottedleaf.moonrise.common.util.MoonriseConstants] NUMA enable flag is not set; however there is NUMA interaction support for this OS.
+[18:58:28] [Server thread/INFO]: [ca.spottedleaf.moonrise.common.util.MoonriseConstants] Detected 1 NUMA nodes.
+[18:58:29] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[18:58:29] [Server thread/INFO]: Prepared spawn area in 0 ms
+[18:58:29] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[18:58:29] [Server thread/INFO]: Prepared spawn area in 0 ms
+[18:58:29] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[18:58:29] [Server thread/INFO]: Prepared spawn area in 0 ms
+[18:58:29] [Server thread/INFO]: Done preparing level "world" (0.595s)
+[18:58:29] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.9.1
+[18:58:29] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.21.11 (774)
+[18:58:29] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.2
+[18:58:29] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[18:58:29] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.16+2355-f7fded2
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[18:58:29] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[18:58:29] [Server thread/INFO]: [WorldGuard] Loading region data...
+[18:58:30] [Server thread/INFO]: [ItemEdit] Enabling ItemEdit v3.7.8
+[18:58:30] [Server thread/INFO]: [ItemEdit] Hooking into MiniMessageAPI see https://webui.advntr.dev/
+[18:58:30] [Server thread/INFO]: [ItemEdit] Selected Storage Type: YAML
+[18:58:30] [Server thread/INFO]: [ItemEdit] Hooking into Vault
+[18:58:30] [Server thread/INFO]: [ItemEdit] Hooking into PlaceHolderAPI
+[18:58:30] [Server thread/INFO]: [ItemEdit] placeholders:
+[18:58:30] [Server thread/INFO]: [ItemEdit]   %itemedit_amount_<{itemid}>_[{slot}]_[{player}]%
+[18:58:30] [Server thread/INFO]: [ItemEdit]     shows how many itemid player has on slot
+[18:58:30] [Server thread/INFO]: [ItemEdit]     <{itemid}> for item id on serveritem
+[18:58:30] [Server thread/INFO]: [ItemEdit]     [{slot}] for the slot where the item should be counted, by default inventory
+[18:58:30] [Server thread/INFO]: [ItemEdit]       Values: inventory (include offhand), equip (include offhand), inventoryandequip (include offhand), hand, offhand, head, chest, legs, feet
+[18:58:30] [Server thread/INFO]: [ItemEdit]     [{player}] for the player, by default self
+[18:58:30] [Server thread/INFO]: [ItemEdit]     example: %itemedit_amount_{my_item_id}_{hand}%
+[18:58:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: itemedit [1.0]
+[18:58:30] [Server thread/INFO]: [ItemEdit] # Enabled (took 166 ms)
+[18:58:30] [Server thread/INFO]: [Skript] Enabling Skript v2.12.2
+[18:58:30] [ForkJoinPool.commonPool-worker-1/INFO]: [Skript] A new version of Skript is available: 2.15.2 (you're currently running 2.12.2)
+[18:58:30] [ForkJoinPool.commonPool-worker-1/INFO]: Download it at: https://github.com/SkriptLang/Skript/releases/download/2.15.2/Skript-2.15.2.jar
+[18:58:31] [Server thread/INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[18:58:31] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v5.6.2
+[18:58:33] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: multiverse-core [5.6.2]
+[18:58:33] [Server thread/INFO]: [Multiverse-Core] API service loaded!
+[18:58:33] [Server thread/INFO]: [Multiverse-Core] Version 5.6.2 (API v5.6) Enabled - By dumptruckman, Rigby, fernferret, lithium3141, main--, benwoo1110 and Zax71
+[18:58:33] [Server thread/INFO]: [Multiverse-Core] Loving Multiverse-Core? Please consider supporting the project with a small donation: https://github.com/sponsors/Multiverse
+[18:58:33] [Server thread/INFO]: [ServersNPC] Enabling ServersNPC v5.3
+[18:58:33] [Server thread/INFO]: [Enchantments_plus] Enabling Enchantments_plus v4.0.5
+[18:58:33] [Server thread/INFO]: [Enchantments_plus] Loading magic compatibillity file, if this step fails you should notify the devs about this.
+[18:58:33] [Server thread/ERROR]: Error occurred while enabling Enchantments_plus v4.0.5 (Is it up to date?)
+java.lang.ClassCastException: interface org.bukkit.block.Biome not an enum
+	at java.base/java.util.EnumSet.noneOf(EnumSet.java:115) ~[?:?]
+	at enchantments-plus-4.0.5.jar//de.geolykt.enchantments_plus.compatibility.CompatibilityAdapter.loadValues(CompatibilityAdapter.java:328) ~[?:?]
+	at enchantments-plus-4.0.5.jar//de.geolykt.enchantments_plus.Enchantments_plus.loadConfigs(Enchantments_plus.java:76) ~[?:?]
+	at enchantments-plus-4.0.5.jar//de.geolykt.enchantments_plus.Enchantments_plus.onEnable(Enchantments_plus.java:117) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:279) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:207) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:639) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:596) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.MinecraftServer.initPostWorld(MinecraftServer.java:636) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:365) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1253) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:388) ~[paper-1.21.11.jar:1.21.11-132-c5eb079]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+[18:58:33] [Server thread/INFO]: [Enchantments_plus] Disabling Enchantments_plus v4.0.5
+[18:58:33] [Server thread/INFO]: [CataMines] Enabling CataMines v2.5.11
+[18:58:33] [Server thread/INFO]: [CataMines] Loading config file
+[18:58:33] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: catamines [2.5.11]
+[18:58:33] [Server thread/INFO]: [TAB] Enabling TAB v6.0.2
+[18:58:33] [Server thread/INFO]: [TAB] Found NMS implementation: me.neznamy.tab.platforms.bukkit.paper_1_21_11.NMSImplementationProvider
+[18:58:33] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[18:58:33] [Server thread/INFO]: [TAB] [WARN] Found a total of 1 issues.
+[18:58:33] [Server thread/INFO]: [TAB] Enabled in 360ms
+[18:58:33] [Server thread/INFO]: [AxShulkers] Enabling AxShulkers v1.23.0
+[18:58:34] [ForkJoinPool.commonPool-worker-1/INFO]: [Skript] Loaded 5684 aliases in 2069ms
+[18:58:34] [Server thread/INFO]: [AxShulkers] Loaded plugin! Using H2 database to store data!
+[18:58:34] [Server thread/INFO]: [Essentials] Enabling Essentials v2.22.0-dev+112-5baf239
+[18:58:34] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[18:58:34] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Paper 1.13+ Tile Entity Provider as the provider for TileEntityProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Paper Biome Key Provider as the provider for BiomeKeyProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[18:58:34] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[18:58:35] [Server thread/INFO]: [Essentials] Loaded 46312 items from items.json.
+[18:58:35] [Server thread/INFO]: [Essentials] Using locale en
+[18:58:35] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[18:58:35] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[18:58:35] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
+[18:58:35] [Server thread/INFO]: [Essentials] Using Vault based permissions (LuckPerms)
+[18:58:35] [Server thread/INFO]: [FancyHolograms] Enabling FancyHolograms v2.10.0
+[18:58:35] [FancyLogger/INFO]: [FancyHolograms] (Server thread) INFO: Successfully enabled FancyHolograms version 2.10.0
+[18:58:35] [Server thread/INFO]: [ItemTag] Enabling ItemTag v3.7.5
+[18:58:35] [Server thread/INFO]: [ItemTag] Data using Spigot PersistentDataContainer
+[18:58:35] [Server thread/INFO]: [ItemTag] Hooking into PlaceholderApi
+[18:58:35] [Server thread/INFO]: [ItemTag] Hooked into PlaceHolderAPI:
+[18:58:35] [Server thread/INFO]: [ItemTag] placeholders:
+[18:58:35] [Server thread/INFO]: [ItemTag]   %itemtag_cooldown_<timeunit>_[cooldownid]%
+[18:58:35] [Server thread/INFO]: [ItemTag]     shows how much cooldown has selected cooldownid for player
+[18:58:35] [Server thread/INFO]: [ItemTag]     <timeunit> may be h, s or ms
+[18:58:35] [Server thread/INFO]: [ItemTag]     [cooldownid] for cooldown type, by default default
+[18:58:35] [Server thread/INFO]: [ItemTag]     example: %itemtag_cooldown_s_anid%
+[18:58:35] [Server thread/INFO]: [ItemTag]   %itemtag_handcooldown_<timeunit>%
+[18:58:35] [Server thread/INFO]: [ItemTag]     shows how much cooldown has player on the item in his hand
+[18:58:35] [Server thread/INFO]: [ItemTag]     <timeunit> may be h, s or ms
+[18:58:35] [Server thread/INFO]: [ItemTag]     example: %itemtag_handcooldown_s%
+[18:58:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: itemtag [1.0]
+[18:58:35] [Server thread/INFO]: [ItemTag] # Enabled (took 92 ms)
+[18:58:35] [Server thread/INFO]: [GMusic] Enabling GMusic v2.2.2
+[18:58:35] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: gmusic [2.2.2]
+[18:58:35] [Server thread/INFO]: [WorldGuard] Registering session handler dev.geco.gmusic.link.worldguard.RegionFlagHandler
+[18:58:35] [Server thread/INFO]: [GMusic] The plugin was successfully enabled.
+[18:58:35] [Server thread/INFO]: [GMusic] Link with PlaceholderAPI successful!
+[18:58:35] [Server thread/INFO]: [GMusic] Link with WorldGuard successful!
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] Enabling CrazyEnchantments v2.7.2
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] Cannot extract config.yml to plugins/CrazyEnchantments/config.yml, because it already exists.
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] Cannot extract BlockList.yml to plugins/CrazyEnchantments/BlockList.yml, because it already exists.
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] Cannot extract HeadMap.yml to plugins/CrazyEnchantments/HeadMap.yml, because it already exists.
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] Cannot extract Data.yml to plugins/CrazyEnchantments/Data.yml, because it already exists.
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] Cannot extract Enchantments.yml to plugins/CrazyEnchantments/Enchantments.yml, because it already exists.
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] Cannot extract GKitz.yml to plugins/CrazyEnchantments/GKitz.yml, because it already exists.
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] Cannot extract Messages.yml to plugins/CrazyEnchantments/Messages.yml, because it already exists.
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] Cannot extract Enchantment-Types.yml to plugins/CrazyEnchantments/Enchantment-Types.yml, because it already exists.
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] Cannot extract Tinker.yml to plugins/CrazyEnchantments/Tinker.yml, because it already exists.
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: === CrazyEnchantment Hook Status ===
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: WORLDEDIT FOUND
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: VAULT FOUND
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: TOWNYADVANCED NOT FOUND
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: LANDS NOT FOUND
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: MCMMO NOT FOUND
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: GRIEF_PREVENTION NOT FOUND
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: PLOT_SQUARED NOT FOUND
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: SUPERIORSKYBLOCK NOT FOUND
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: WORLDGUARD FOUND
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments]: FACTIONS_UUID NOT FOUND
+[18:58:35] [Server thread/INFO]: [CrazyEnchantments] G-Kitz support is now enabled.
+[18:58:35] [Server thread/INFO]: [skRayFall] Enabling skRayFall v1.9.30
+[18:58:35] [Server thread/INFO]: [skRayFall] Enabling skRayFall 1.9.30
+[18:58:35] [Server thread/INFO]: [skRayFall] Citizens not found!
+[18:58:35] [Server thread/INFO]: [skRayFall] Enabling EffectLib
+[18:58:35] [Server thread/INFO]: [skRayFall] No Votifier Found
+[18:58:35] [Server thread/INFO]: [skRayFall] Enabling 1.8+ support
+[18:58:35] [Server thread/INFO]: [skRayFall] Enabling 1.9+ support
+[18:58:35] [Server thread/INFO]: [skRayFall] Enabling 1.17+ support
+[18:58:36] [Server thread/INFO]: [skRayFall] skRayFall is ready
+[18:58:36] [Server thread/INFO]: [Shopkeepers] Enabling Shopkeepers v2.26.1
+[18:58:36] [Server thread/INFO]: [Shopkeepers] Loading the data of 8 shopkeepers ...
+[18:58:36] [Server thread/INFO]: [HubThat] Enabling HubThat v10.1.184
+[18:58:36] [Server thread/WARN]: [HubThat] HubThat: Checking if config exists...
+[18:58:36] [Server thread/WARN]: [HubThat] Loading config...
+[18:58:36] [Server thread/INFO]: [HubThat] All files are working correctly.
+[18:58:36] [Server thread/INFO]: [HubThat] Plugin HubThat Successfully Loaded!
+[18:58:36] [Server thread/INFO]: [LPC] Enabling LPC v3.7.1
+[18:58:36] [Server thread/INFO]: [spark] Starting background profiler...
+[18:58:36] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[18:58:36] [Server thread/INFO]: Running delayed init tasks
+[18:58:36] [Craft Scheduler Thread - 0 - Essentials/INFO]: [Essentials] Fetching version information...
+[18:58:36] [Craft Scheduler Thread - 2 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[18:58:36] [Craft Scheduler Thread - 2 - Vault/INFO]: [Vault] Checking for Updates ... 
+[18:58:36] [Craft Scheduler Thread - 6 - ItemTag/INFO]: [ItemTag] NEW UPDATE (3.7.5 -> 3.7.6) available at https://modrinth.com/plugin/itemtag/version/latest
+[18:58:36] [Craft Scheduler Thread - 2 - Vault/INFO]: [Vault] No new version available
+[18:58:36] [Server thread/INFO]: [Skript] Loading variables...
+[18:58:36] [Server thread/INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[18:58:37] [Server thread/INFO]: [Skript] All scripts loaded without errors.
+[18:58:37] [Server thread/INFO]: [Skript] Loaded 1 script with a total of 1 structure in 0.05 seconds
+[18:58:37] [Server thread/INFO]: [Skript] Finished loading.
+[18:58:37] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
+[18:58:37] [Server thread/INFO]: [CataMines] Loading mines from files...
+[18:58:37] [Server thread/INFO]: [CataMines] Starting mines and registering commands. Running version 2.5.11
+[18:58:37] [Server thread/INFO]: [CataMines] Registering listeners
+[18:58:37] [Server thread/INFO]: Done (26.182s)! For help, type "help"
+[18:58:37] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+[18:58:37] [Server thread/INFO]: 1 placeholder hook(s) registered!
+[18:58:37] [Paper Async Task Handler Thread - 1/WARN]: *************************************************************************************
+[18:58:37] [Paper Async Task Handler Thread - 1/WARN]: You are running the latest build for your Minecraft version (1.21.11)
+[18:58:37] [Paper Async Task Handler Thread - 1/WARN]: However, you are 2 release(s) behind the latest stable release (26.1.2)!
+[18:58:37] [Paper Async Task Handler Thread - 1/WARN]: It is recommended that you update as soon as possible
+[18:58:37] [Paper Async Task Handler Thread - 1/WARN]: https://papermc.io/downloads/paper
+[18:58:37] [Paper Async Task Handler Thread - 1/WARN]: *************************************************************************************
+[19:02:00] [User Authenticator #0/INFO]: UUID of player Darkanas1992013 is a2cf3d24-0943-379f-8d30-2f558aea3fdd
+[19:02:00] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LuckPerms, WorldGuard]
+[19:02:01] [Server thread/INFO]: Darkanas1992013 (/127.198.77.111:60557) lost connection: Disconnected
+[19:02:06] [User Authenticator #0/INFO]: UUID of player Darkanas1992013 is a2cf3d24-0943-379f-8d30-2f558aea3fdd
+[19:02:08] [Server thread/INFO]: Darkanas1992013 joined the game
+[19:02:08] [Server thread/INFO]: Darkanas1992013[/127.198.77.111:57537] logged in with entity id 2 at ([world]-62.97151396647049, 9.0, -98.32242945674523)
+[19:02:28] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:02:28] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:02:28] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:02:28] [Server thread/INFO]: [TAB] [WARN] Found a total of 1 issues.
+[19:02:28] [Server thread/INFO]: [TAB] Enabled in 23ms
+[19:04:06] [Server thread/INFO]: Darkanas1992013 issued server command: /papi ecloud download Player
+[19:04:06] [placeholderapi-io-#1/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[19:04:30] [Server thread/INFO]: Darkanas1992013 issued server command: /papi ecloud download PlayerTime
+[19:04:30] [placeholderapi-io-#2/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[19:04:52] [Server thread/INFO]: Darkanas1992013 issued server command: /papi ecloud download Statistic
+[19:04:52] [placeholderapi-io-#1/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[19:05:10] [Server thread/INFO]: Darkanas1992013 issued server command: /papi ecloud download Server
+[19:05:10] [placeholderapi-io-#2/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[19:05:22] [Server thread/INFO]: Darkanas1992013 issued server command: /papi ecloud download LuckPerms
+[19:05:22] [placeholderapi-io-#1/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[19:05:47] [Server thread/INFO]: Darkanas1992013 issued server command: /papi ecloud download World
+[19:05:47] [placeholderapi-io-#2/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[19:06:02] [Server thread/INFO]: Darkanas1992013 issued server command: /papi reload
+[19:06:02] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[19:06:02] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[19:06:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+[19:06:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+[19:06:02] [Server thread/WARN]: [PlaceholderAPI] Cannot load expansion playertime due to a missing plugin: PlayerTime
+[19:06:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+[19:06:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: world [1.2.3]
+[19:06:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+[19:08:13] [Server thread/INFO]: Darkanas1992013 issued server command: /papi reload
+[19:08:13] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[19:08:13] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[19:08:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+[19:08:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+[19:08:13] [Server thread/WARN]: [PlaceholderAPI] Cannot load expansion playertime due to a missing plugin: PlayerTime
+[19:08:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+[19:08:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: world [1.2.3]
+[19:08:13] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+[19:08:25] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:08:25] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:08:25] [Server thread/INFO]: [TAB] [WARN] File plugins/TAB/config.yml has broken syntax.
+[19:08:25] [Server thread/INFO]: [TAB] Error message from yaml parser: while scanning a simple key
+ in 'reader', line 94, column 5:
+        "%player_ping%"
+        ^
+could not find expected ':'
+ in 'reader', line 95, column 1:
+    %player_health%
+    ^
+
+[19:08:25] [Server thread/INFO]: [TAB] Suggestions to fix yaml syntax:
+[19:08:25] [Server thread/INFO]: [TAB] - Add " at the beginning of value at line 94
+[19:08:25] [Server thread/INFO]: [TAB] - Add "- " at the beginning of line 94
+[19:08:25] [Server thread/INFO]: [TAB] - Remove line 94 or add ':' at the end
+[19:08:25] [Server thread/INFO]: [TAB] - Remove line 95 or add ':' at the end
+[19:08:25] [Server thread/INFO]: [TAB] - Remove line 96 or add ':' at the end
+[19:08:25] [Server thread/INFO]: [TAB] - Remove line 98 or add ':' at the end
+[19:08:25] [Server thread/INFO]: [TAB] - Remove line 100 or add ':' at the end
+[19:08:25] [Server thread/INFO]: [TAB] - Remove line 102 or add ':' at the end
+[19:08:25] [Server thread/INFO]: [TAB] - Remove line 103 or add ':' at the end
+[19:08:25] [Server thread/INFO]: [TAB] - Remove line 105 or add ':' at the end
+[19:08:25] [Server thread/INFO]: [TAB] - Wrap value in line 95 into quotes.
+[19:08:25] [Server thread/INFO]: [TAB] - Wrap value in line 96 into quotes.
+[19:08:25] [Server thread/INFO]: [TAB] - Wrap value in line 98 into quotes.
+[19:08:25] [Server thread/INFO]: [TAB] - Wrap value in line 100 into quotes.
+[19:08:25] [Server thread/INFO]: [TAB] - Wrap value in line 102 into quotes.
+[19:08:25] [Server thread/INFO]: [TAB] - Wrap value in line 103 into quotes.
+[19:08:25] [Server thread/INFO]: [TAB] - Wrap value in line 105 into quotes.
+[19:08:25] [Server thread/INFO]: [TAB] - Remove 3 space(s) from line 92
+[19:08:25] [Server thread/INFO]: [TAB] - Remove 4 space(s) from line 106
+[19:08:25] [Server thread/INFO]: [TAB] [WARN] Did not enable due to a broken configuration file.
+[19:08:53] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:08:53] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:08:54] [Server thread/INFO]: [TAB] [WARN] Found a total of 1 issues.
+[19:08:54] [Server thread/INFO]: [TAB] Enabled in 20ms
+[19:12:10] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:12:10] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:12:10] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:12:10] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "add". Valid keys: [change-interval, texts]
+[19:12:10] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[19:12:10] [Server thread/INFO]: [TAB] Enabled in 14ms
+[19:13:47] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:13:47] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:13:47] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:13:47] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "add". Valid keys: [change-interval, texts]
+[19:13:47] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[19:13:47] [Server thread/INFO]: [TAB] Enabled in 18ms
+[19:14:23] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:14:23] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:14:23] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:14:23] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "add". Valid keys: [change-interval, texts]
+[19:14:23] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[19:14:23] [Server thread/INFO]: [TAB] Enabled in 13ms
+[19:15:44] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:15:44] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:15:44] [Server thread/INFO]: [TAB] [WARN] File plugins/TAB/animations.yml has broken syntax.
+[19:15:44] [Server thread/INFO]: [TAB] Error message from yaml parser: while parsing a block mapping
+ in 'reader', line 1, column 1:
+    MyAnimation1:
+    ^
+expected <block end>, but found '<block mapping start>'
+ in 'reader', line 340, column 2:
+     add:
+     ^
+
+[19:15:44] [Server thread/INFO]: [TAB] Suggestions to fix yaml syntax:
+[19:15:44] [Server thread/INFO]: [TAB] - Remove one " from the end of line 354
+[19:15:44] [Server thread/INFO]: [TAB] - Add or remove one space at line 340
+[19:15:44] [Server thread/INFO]: [TAB] [WARN] Did not enable due to a broken configuration file.
+[19:15:50] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:15:50] [Server thread/INFO]: [TAB] [WARN] File plugins/TAB/animations.yml has broken syntax.
+[19:15:50] [Server thread/INFO]: [TAB] Error message from yaml parser: while parsing a block mapping
+ in 'reader', line 1, column 1:
+    MyAnimation1:
+    ^
+expected <block end>, but found '<block mapping start>'
+ in 'reader', line 340, column 2:
+     add:
+     ^
+
+[19:15:50] [Server thread/INFO]: [TAB] Suggestions to fix yaml syntax:
+[19:15:50] [Server thread/INFO]: [TAB] - Remove one " from the end of line 354
+[19:15:50] [Server thread/INFO]: [TAB] - Add or remove one space at line 340
+[19:15:50] [Server thread/INFO]: [TAB] [WARN] Did not enable due to a broken configuration file.
+[19:16:00] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:16:00] [Server thread/INFO]: [TAB] [WARN] File plugins/TAB/animations.yml has broken syntax.
+[19:16:00] [Server thread/INFO]: [TAB] Error message from yaml parser: while parsing a block mapping
+ in 'reader', line 1, column 1:
+    MyAnimation1:
+    ^
+expected <block end>, but found '<block mapping start>'
+ in 'reader', line 340, column 2:
+     add:
+     ^
+
+[19:16:00] [Server thread/INFO]: [TAB] Suggestions to fix yaml syntax:
+[19:16:00] [Server thread/INFO]: [TAB] - Remove one " from the end of line 354
+[19:16:00] [Server thread/INFO]: [TAB] - Add or remove one space at line 340
+[19:16:00] [Server thread/INFO]: [TAB] [WARN] Did not enable due to a broken configuration file.
+[19:17:12] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:17:12] [Server thread/INFO]: [TAB] [WARN] File plugins/TAB/animations.yml has broken syntax.
+[19:17:12] [Server thread/INFO]: [TAB] Error message from yaml parser: while parsing a block mapping
+ in 'reader', line 1, column 1:
+    MyAnimation1:
+    ^
+expected <block end>, but found '<block mapping start>'
+ in 'reader', line 340, column 2:
+     add:
+     ^
+
+[19:17:12] [Server thread/INFO]: [TAB] Suggestions to fix yaml syntax:
+[19:17:12] [Server thread/INFO]: [TAB] - Remove one " from the end of line 354
+[19:17:12] [Server thread/INFO]: [TAB] - Add or remove one space at line 340
+[19:17:12] [Server thread/INFO]: [TAB] [WARN] Did not enable due to a broken configuration file.
+[19:17:22] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:17:22] [Server thread/INFO]: [TAB] [WARN] File plugins/TAB/animations.yml has broken syntax.
+[19:17:22] [Server thread/INFO]: [TAB] Error message from yaml parser: while parsing a block mapping
+ in 'reader', line 1, column 1:
+    MyAnimation1:
+    ^
+expected <block end>, but found '<block mapping start>'
+ in 'reader', line 340, column 2:
+     add:
+     ^
+
+[19:17:22] [Server thread/INFO]: [TAB] Suggestions to fix yaml syntax:
+[19:17:22] [Server thread/INFO]: [TAB] - Remove one " from the end of line 354
+[19:17:22] [Server thread/INFO]: [TAB] - Add or remove one space at line 340
+[19:17:22] [Server thread/INFO]: [TAB] [WARN] Did not enable due to a broken configuration file.
+[19:18:09] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:18:09] [Server thread/INFO]: [TAB] [WARN] File plugins/TAB/animations.yml has broken syntax.
+[19:18:09] [Server thread/INFO]: [TAB] Error message from yaml parser: while scanning a quoted scalar
+ in 'reader', line 354, column 70:
+     ... CD5 &#5487CBP&#5473C0V&#545EB6P""
+                                         ^
+found unexpected end of stream
+ in 'reader', line 354, column 71:
+     ... D5 &#5487CBP&#5473C0V&#545EB6P""
+                                         ^
+
+[19:18:09] [Server thread/INFO]: [TAB] Suggestions to fix yaml syntax:
+[19:18:09] [Server thread/INFO]: [TAB] - Remove one " from the end of line 354
+[19:18:09] [Server thread/INFO]: [TAB] [WARN] Did not enable due to a broken configuration file.
+[19:19:34] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:19:34] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:19:34] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "123". Valid keys: [change-interval, texts]
+[19:19:34] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[19:19:34] [Server thread/INFO]: [TAB] Enabled in 9ms
+[19:19:50] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:19:50] [Server thread/INFO]: [TAB] Disabled in 0ms
+[19:19:50] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:19:50] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "123". Valid keys: [change-interval, texts]
+[19:19:50] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[19:19:50] [Server thread/INFO]: [TAB] Enabled in 8ms
+[19:19:58] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:19:58] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:19:58] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:19:58] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "123". Valid keys: [change-interval, texts]
+[19:19:58] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[19:19:58] [Server thread/INFO]: [TAB] Enabled in 11ms
+[19:21:37] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:21:37] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:21:37] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:21:37] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "Box pvp". Valid keys: [change-interval, texts]
+[19:21:37] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[19:21:37] [Server thread/INFO]: [TAB] Enabled in 10ms
+[19:22:36] [Server thread/INFO]: Darkanas1992013 lost connection: Timed out
+[19:22:36] [Server thread/INFO]: Darkanas1992013 left the game
+[19:24:47] [User Authenticator #1/INFO]: UUID of player Darkanas1992013 is a2cf3d24-0943-379f-8d30-2f558aea3fdd
+[19:24:48] [Server thread/INFO]: Darkanas1992013 joined the game
+[19:24:48] [Server thread/INFO]: Darkanas1992013[/127.198.77.111:49343] logged in with entity id 36 at ([world]-65.92728193160661, 9.0, -100.22430908155125)
+[19:25:15] [Server thread/INFO]: [Darkanas1992013: Set own game mode to Creative Mode]
+[19:25:29] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:25:29] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:25:29] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:25:29] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "Box pvp". Valid keys: [change-interval, texts]
+[19:25:29] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[19:25:29] [Server thread/INFO]: [TAB] Enabled in 11ms
+[19:25:39] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:25:39] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:25:39] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:25:39] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "Box pvp". Valid keys: [change-interval, texts]
+[19:25:39] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[19:25:39] [Server thread/INFO]: [TAB] Enabled in 9ms
+[19:25:46] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:25:46] [Server thread/INFO]: [TAB] Disabled in 1ms
+[19:25:46] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:25:46] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "Box pvp". Valid keys: [change-interval, texts]
+[19:25:46] [Server thread/INFO]: [TAB] [WARN] Found a total of 2 issues.
+[19:25:46] [Server thread/INFO]: [TAB] Enabled in 8ms
+[19:28:41] [Server thread/INFO]: Darkanas1992013 issued server command: /tab reload
+[19:28:41] [Server thread/INFO]: [TAB] Disabled in 0ms
+[19:28:41] [Server thread/INFO]: [TAB] [WARN] [animations.yml] .Box: Configuration section ".Box" has unknown key "name". Valid keys: [change-interval, texts]
+[19:28:41] [Server thread/INFO]: [TAB] [WARN] Found a total of 1 issues.
+[19:28:41] [Server thread/INFO]: [TAB] Enabled in 8ms
+[19:30:41] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag coal block-break allow
+[19:30:55] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[19:30:55] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[19:30:59] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:31:10] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag coal block-break allow
+[19:31:24] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[19:31:34] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag coal block-break allow
+[19:31:59] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:32:07] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[19:32:07] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[19:32:20] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[19:32:38] [Server thread/INFO]: Darkanas1992013 issued server command: /rg del coal
+[19:32:54] [Server thread/INFO]: Darkanas1992013 issued server command: /rg define coal
+[19:32:59] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:33:03] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags
+[19:33:21] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags coal
+[19:33:40] [User Authenticator #2/INFO]: UUID of player SHENAWY is abecdd01-0174-3699-bf02-17200ad0ecd6
+[19:33:41] [Server thread/INFO]: SHENAWY (abecdd01-0174-3699-bf02-17200ad0ecd6) lost connection: Disconnected
+[19:33:45] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags coal block-break allow
+[19:33:47] [User Authenticator #2/INFO]: UUID of player SHENAWY is abecdd01-0174-3699-bf02-17200ad0ecd6
+[19:33:48] [Server thread/INFO]: SHENAWY joined the game
+[19:33:48] [Server thread/INFO]: SHENAWY[/127.58.200.127:50799] logged in with entity id 72 at ([world]3.9198238510506833, 154.0, -27.326744287219494)
+[19:33:49] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag coal block-break allow
+[19:33:52] [Server thread/INFO]: [@: Killed Bat]
+[19:33:58] [Server thread/INFO]: [SHENAWY: Set own game mode to Creative Mode]
+[19:33:59] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:34:20] [Server thread/INFO]: [@: Killed 2 entities]
+[19:34:27] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags coal block-break allow
+[19:34:33] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag coal block-break allow
+[19:34:34] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: 1.21.11! Trying to find NMS support
+[19:34:34] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_21_R7' loaded!
+[19:34:34] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'AxShulkers' to create a bStats instance!
+[19:34:34] [Server thread/INFO]: [@: Killed Bat]
+[19:34:38] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[19:34:38] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[19:34:47] [Server thread/INFO]: [@: Killed Bat]
+[19:34:56] [Server thread/INFO]: SHENAWY issued server command: /shopkeeper Admin-shop
+[19:34:59] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:35:00] [Server thread/INFO]: [@: Killed Bat]
+[19:35:02] [Server thread/INFO]: [@: Killed Bat]
+[19:35:02] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[19:35:08] [Server thread/INFO]: [@: Killed Bat]
+[19:35:12] [Server thread/INFO]: [@: Killed Bat]
+[19:35:19] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags
+[19:35:29] [Server thread/INFO]: [@: Killed Bat]
+[19:35:36] [Server thread/INFO]: [@: Killed Bat]
+[19:35:38] [Server thread/INFO]: [@: Killed Bat]
+[19:35:40] [Server thread/INFO]: [@: Killed Bat]
+[19:35:58] [Server thread/INFO]: [@: Killed Bat]
+[19:36:06] [Server thread/INFO]: [@: Killed Bat]
+[19:36:08] [Server thread/WARN]: SHENAWY moved too quickly! 11.736694435404875,-6.479130216720989,11.43027528916054
+[19:36:16] [Server thread/INFO]: [@: Killed Bat]
+[19:36:19] [Server thread/INFO]: [@: Killed Bat]
+[19:36:24] [Server thread/INFO]: [@: Killed Bat]
+[19:36:33] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags -w "world" -p 2 pvp
+[19:36:52] [Server thread/INFO]: [@: Killed Bat]
+[19:36:56] [Server thread/INFO]: [@: Killed Bat]
+[19:36:57] [Server thread/INFO]: [@: Killed 2 entities]
+[19:36:59] [Server thread/INFO]: [@: Killed Bat]
+[19:37:02] [Server thread/INFO]: [@: Killed Bat]
+[19:37:09] [Server thread/INFO]: [@: Killed Bat]
+[19:37:11] [Server thread/INFO]: [@: Killed Bat]
+[19:37:19] [Server thread/INFO]: [@: Killed Bat]
+[19:37:30] [Server thread/INFO]: [@: Killed Bat]
+[19:37:58] [Server thread/INFO]: [@: Killed Bat]
+[19:37:59] [Server thread/INFO]: [@: Killed Bat]
+[19:38:06] [Server thread/INFO]: [@: Killed Bat]
+[19:38:14] [Server thread/INFO]: [@: Killed Bat]
+[19:38:18] [Server thread/INFO]: [@: Killed Bat]
+[19:38:31] [Server thread/INFO]: [@: Killed Bat]
+[19:38:35] [Server thread/INFO]: [@: Killed Bat]
+[19:38:36] [Server thread/INFO]: [@: Killed Bat]
+[19:38:37] [Server thread/INFO]: [@: Killed Bat]
+[19:38:45] [Server thread/INFO]: [@: Killed 2 entities]
+[19:38:55] [Server thread/INFO]: [@: Killed Bat]
+[19:38:59] [Server thread/INFO]: [@: Killed Bat]
+[19:39:02] [Server thread/INFO]: [@: Killed Bat]
+[19:39:02] [Server thread/INFO]: [@: Killed 2 entities]
+[19:39:03] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[19:39:03] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[19:39:11] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[19:39:16] [Server thread/INFO]: [@: Killed Bat]
+[19:39:17] [Server thread/INFO]: [@: Killed 2 entities]
+[19:39:23] [Server thread/INFO]: [@: Killed Bat]
+[19:39:31] [Server thread/INFO]: [@: Killed Bat]
+[19:39:32] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag coal block-break allow
+[19:39:32] [Server thread/INFO]: [@: Killed Bat]
+[19:39:32] [Server thread/INFO]: [@: Killed Bat]
+[19:39:43] [Server thread/INFO]: [@: Killed Bat]
+[19:39:44] [Server thread/INFO]: [@: Killed Bat]
+[19:39:51] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[19:39:51] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[19:39:59] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:40:02] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag coal block-break allow
+[19:40:06] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[19:40:08] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag coal block-break allow
+[19:40:09] [Server thread/INFO]: [@: Killed Bat]
+[19:40:14] [Server thread/INFO]: [@: Killed Bat]
+[19:40:17] [Server thread/INFO]: [@: Killed Bat]
+[19:40:21] [Server thread/INFO]: [@: Killed Bat]
+[19:40:22] [Server thread/INFO]: [@: Killed Bat]
+[19:40:29] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:40:34] [Server thread/INFO]: [@: Killed Bat]
+[19:40:53] [Server thread/INFO]: [@: Killed Bat]
+[19:41:03] [Server thread/INFO]: [@: Killed Bat]
+[19:41:08] [Server thread/INFO]: [@: Killed Bat]
+[19:41:11] [Server thread/INFO]: SHENAWY issued server command: /ie enchant unbreaking 2
+[19:41:23] [Server thread/INFO]: [@: Killed Bat]
+[19:41:23] [Server thread/INFO]: SHENAWY issued server command: /ie enchant unbreaking 3
+[19:41:23] [Server thread/INFO]: [@: Killed Bat]
+[19:41:24] [Server thread/INFO]: [@: Killed Bat]
+[19:41:28] [Server thread/INFO]: [@: Killed Bat]
+[19:41:30] [Server thread/INFO]: SHENAWY issued server command: /ie enchant mending
+[19:41:34] [Server thread/INFO]: [@: Killed Bat]
+[19:42:00] [Server thread/INFO]: [@: Killed Bat]
+[19:42:08] [Server thread/INFO]: [@: Killed Bat]
+[19:42:14] [Server thread/INFO]: [@: Killed Bat]
+[19:42:20] [Server thread/INFO]: [@: Killed Bat]
+[19:42:21] [Server thread/INFO]: [@: Killed Bat]
+[19:42:21] [Server thread/INFO]: [@: Killed Bat]
+[19:42:22] [Server thread/INFO]: [@: Killed Bat]
+[19:42:37] [Server thread/INFO]: [@: Killed Bat]
+[19:42:48] [Server thread/INFO]: [@: Killed Bat]
+[19:43:02] [Server thread/INFO]: [@: Killed Bat]
+[19:43:06] [Server thread/INFO]: [@: Killed Bat]
+[19:43:07] [Server thread/INFO]: [@: Killed Bat]
+[19:43:09] [Server thread/INFO]: [@: Killed Bat]
+[19:43:09] [Server thread/INFO]: [@: Killed Bat]
+[19:43:10] [Server thread/INFO]: [@: Killed Bat]
+[19:43:12] [Server thread/INFO]: [@: Killed Bat]
+[19:43:12] [Server thread/INFO]: [@: Killed Bat]
+[19:43:15] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[19:43:15] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[19:43:17] [Server thread/INFO]: [@: Killed Bat]
+[19:43:22] [Server thread/INFO]: SHENAWY issued server command: /ie enchant 2
+[19:43:31] [Server thread/INFO]: SHENAWY issued server command: /ie enchant efficiency 2
+[19:43:33] [Server thread/INFO]: [@: Killed Bat]
+[19:43:37] [Server thread/INFO]: [@: Killed Bat]
+[19:43:41] [Server thread/INFO]: SHENAWY issued server command: /ie enchant efficiency 4
+[19:43:46] [Server thread/INFO]: [@: Killed Bat]
+[19:43:49] [Server thread/INFO]: [@: Killed Bat]
+[19:44:13] [Server thread/INFO]: [@: Killed Bat]
+[19:44:22] [Server thread/INFO]: [@: Killed Bat]
+[19:44:27] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[19:44:29] [Server thread/INFO]: [@: Killed Bat]
+[19:44:32] [Server thread/INFO]: [@: Killed Bat]
+[19:44:33] [Server thread/INFO]: [@: Killed Bat]
+[19:44:38] [Server thread/INFO]: [@: Killed Bat]
+[19:44:50] [Server thread/INFO]: [@: Killed Bat]
+[19:44:57] [Server thread/INFO]: SHENAWY issued server command: /shopkeeper Admin-shop
+[19:45:17] [Server thread/INFO]: [@: Killed Bat]
+[19:45:20] [Server thread/INFO]: Darkanas1992013 issued server command: /pay SHENAWY 11
+[19:45:23] [Server thread/INFO]: [@: Killed Bat]
+[19:45:47] [Server thread/INFO]: [@: Killed Bat]
+[19:45:53] [Server thread/INFO]: [@: Killed Bat]
+[19:46:02] [Server thread/INFO]: [@: Killed Bat]
+[19:46:05] [Server thread/INFO]: [@: Killed Bat]
+[19:46:18] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag pvp build allow
+[19:46:21] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[19:46:21] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[19:46:29] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:46:32] [Server thread/INFO]: [@: Killed Bat]
+[19:46:39] [Server thread/INFO]: [@: Killed Bat]
+[19:46:53] [Server thread/INFO]: [@: Killed Bat]
+[19:46:59] [Server thread/INFO]: [@: Killed Bat]
+[19:47:08] [Server thread/INFO]: [@: Killed 2 entities]
+[19:47:41] [Server thread/INFO]: [@: Killed Bat]
+[19:47:41] [Server thread/INFO]: [@: Killed Bat]
+[19:47:45] [Server thread/INFO]: [@: Killed Bat]
+[19:47:50] [Server thread/INFO]: [@: Killed Bat]
+[19:47:51] [Server thread/INFO]: [@: Killed Bat]
+[19:47:53] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag pvp build allow
+[19:47:57] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[19:47:58] [Server thread/INFO]: [@: Killed Bat]
+[19:48:00] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag pvp build allow
+[19:48:23] [Server thread/INFO]: [@: Killed Bat]
+[19:48:24] [Server thread/INFO]: Darkanas1992013 issued server command: /unban pixel_gamez
+[19:48:24] [Server thread/INFO]: [Essentials] Player Darkanas1992013 unbanned pixel_gamez
+[19:48:26] [Server thread/INFO]: [@: Killed Bat]
+[19:48:29] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:48:54] [Server thread/INFO]: [@: Killed Bat]
+[19:48:58] [Server thread/INFO]: [@: Killed Bat]
+[19:49:06] [Server thread/INFO]: [@: Killed Bat]
+[19:49:18] [Server thread/INFO]: [@: Killed Bat]
+[19:49:26] [Server thread/INFO]: [@: Killed Bat]
+[19:49:29] [Server thread/INFO]: [@: Killed Bat]
+[19:49:30] [Server thread/INFO]: [@: Killed Bat]
+[19:49:36] [Server thread/INFO]: SHENAWY issued server command: /shopkeeper Admin-shop
+[19:49:38] [Server thread/INFO]: [@: Killed Bat]
+[19:49:40] [Server thread/INFO]: Darkanas1992013 issued server command: /deop pixel_gamez
+[19:49:40] [Server thread/INFO]: [Darkanas1992013: Made pixel_gamez no longer a server operator]
+[19:49:46] [Server thread/INFO]: [@: Killed Bat]
+[19:49:46] [Server thread/INFO]: [@: Killed Bat]
+[19:49:53] [Server thread/INFO]: [@: Killed Bat]
+[19:50:13] [Server thread/INFO]: [@: Killed Bat]
+[19:50:30] [Server thread/INFO]: [@: Killed Bat]
+[19:50:42] [Server thread/INFO]: [@: Killed 2 entities]
+[19:50:48] [Server thread/INFO]: [@: Killed Bat]
+[19:50:52] [Server thread/INFO]: [@: Killed Bat]
+[19:50:52] [Server thread/INFO]: [@: Killed Bat]
+[19:50:53] [Server thread/INFO]: [@: Killed Bat]
+[19:51:07] [Server thread/INFO]: [@: Killed Bat]
+[19:51:11] [Server thread/INFO]: [@: Killed Bat]
+[19:51:14] [Server thread/INFO]: [@: Killed Bat]
+[19:51:19] [Server thread/INFO]: [@: Killed Bat]
+[19:51:20] [Server thread/INFO]: [@: Killed Bat]
+[19:51:22] [Server thread/INFO]: [@: Killed Bat]
+[19:51:30] [Server thread/INFO]: [@: Killed Bat]
+[19:51:38] [Server thread/INFO]: [@: Killed Bat]
+[19:51:47] [Server thread/INFO]: [@: Killed Bat]
+[19:51:48] [Server thread/INFO]: [@: Killed Bat]
+[19:51:55] [Server thread/INFO]: Darkanas1992013 issued server command: /spawm
+[19:51:57] [Server thread/INFO]: Darkanas1992013 issued server command: /spawn
+[19:51:58] [Server thread/INFO]: [@: Killed Bat]
+[19:52:04] [Server thread/INFO]: [@: Killed Bat]
+[19:52:18] [Server thread/INFO]: [@: Killed Bat]
+[19:52:26] [Server thread/INFO]: [@: Killed Bat]
+[19:52:29] [Server thread/INFO]: [@: Killed Bat]
+[19:52:31] [Server thread/INFO]: [@: Killed Bat]
+[19:52:40] [Server thread/INFO]: SHENAWY issued server command: /give SHENAWY barrier 3
+[19:52:46] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags
+[19:52:51] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags -w "world" -p 2 __global__
+[19:52:57] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags -w "world" -p 3 __global__
+[19:53:02] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag -w "world" -h 3 __global__ mob-spawning DENY
+[19:53:29] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:54:08] [Server thread/INFO]: Darkanas1992013 issued server command: /enchant sharpness 4
+[19:54:18] [Server thread/INFO]: Darkanas1992013 issued server command: /enchant sharpness 1
+[19:54:22] [Server thread/INFO]: Darkanas1992013 issued server command: /enchant sharpness 2
+[19:54:25] [Server thread/INFO]: Darkanas1992013 issued server command: /enchant sharpness 2
+[19:54:28] [Server thread/INFO]: Darkanas1992013 issued server command: /enchant sharpness 3
+[19:54:31] [Server thread/INFO]: Darkanas1992013 issued server command: /enchant sharpness 4
+[19:54:36] [Server thread/INFO]: Darkanas1992013 issued server command: /enchant sharpness 5
+[19:55:09] [Server thread/INFO]: Darkanas1992013 issued server command: /ie unbreakable all
+[19:55:13] [Server thread/INFO]: Darkanas1992013 issued server command: /ie unbreakable
+[19:55:17] [Server thread/INFO]: Darkanas1992013 issued server command: /ie unbreakable
+[19:55:19] [Server thread/INFO]: Darkanas1992013 issued server command: /ie unbreakable
+[19:55:20] [Server thread/INFO]: Darkanas1992013 issued server command: /ie unbreakable
+[19:55:23] [Server thread/INFO]: Darkanas1992013 issued server command: /ie unbreakable
+[19:55:27] [Server thread/INFO]: Darkanas1992013 issued server command: /ie unbreakable
+[19:55:32] [Server thread/INFO]: Darkanas1992013 issued server command: /ie unbreakable
+[19:58:32] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag block-break allow
+[19:58:42] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag coal block-break allow
+[19:58:59] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[19:59:32] [Server thread/INFO]: SHENAWY issued server command: /ie enchant silk_touch
+[19:59:38] [Server thread/INFO]: SHENAWY issued server command: /ie hide
+[19:59:40] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag __global__
+[19:59:45] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags __global__
+[19:59:48] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags -w "world" -p 2 __global__
+[19:59:52] [Server thread/INFO]: SHENAWY issued server command: /ie hideall
+[19:59:53] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags -w "world" -p 3 __global__
+[19:59:53] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags -w "world" -p 3 __global__
+[19:59:56] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags -w "world" -p 4 __global__
+[20:00:10] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag -w "world" -h 4 __global__ weather-lock clear
+[20:00:20] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag -w "world" -h 4 __global__ time-lock 10000
+[20:00:28] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags -w "world" -p 5 __global__
+[20:00:29] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[20:00:32] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags -w "world" -p 6 __global__
+[20:00:55] [Server thread/INFO]: Darkanas1992013 issued server command: /tp Darkanas1992013 SHENAWY
+[20:02:24] [Server thread/INFO]: SHENAWY issued server command: /shopkeeper Admin-shop
+[20:02:37] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant sharpness 6
+[20:02:40] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant sharpness 6
+[20:02:46] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant efficiency 6
+[20:02:55] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 6
+[20:02:57] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 6
+[20:03:00] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 6
+[20:03:02] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 6
+[20:03:10] [Server thread/INFO]: Darkanas1992013 issued server command: /spawn
+[20:03:11] [Server thread/INFO]: SHENAWY issued server command: /spawn
+[20:03:53] [Server thread/INFO]: SHENAWY issued server command: /shopkeeper Admin-shop
+[20:04:17] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 6
+[20:04:23] [Server thread/INFO]: SHENAWY issued server command: /shopkeeper Admin-shop
+[20:04:24] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 6
+[20:04:26] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 6
+[20:04:28] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 6
+[20:04:34] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant sharpness 6
+[20:04:38] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant efficiency 6
+[20:04:40] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant sharpness 6
+[20:04:46] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant sharpness 7
+[20:04:47] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant sharpness 7
+[20:04:56] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant efficiency 7
+[20:05:02] [Server thread/INFO]: SHENAWY issued server command: /shopkeeper Admin-shop
+[20:05:28] [Server thread/INFO]: SHENAWY issued server command: /ie enchant silk_touch
+[20:05:36] [Server thread/INFO]: SHENAWY issued server command: /ie hideall
+[20:05:38] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant efficiency 7
+[20:05:41] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant sharpness 7
+[20:05:47] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant efficiency 7
+[20:05:49] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant efficiency 7
+[20:05:50] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant efficiency 7
+[20:05:53] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant efficiency 7
+[20:06:45] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 6
+[20:06:54] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 7
+[20:06:56] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 7
+[20:06:58] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 7
+[20:07:01] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 7
+[20:08:42] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant sharpness 8\
+[20:08:45] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant sharpness 8
+[20:08:55] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant efficiency 8
+[20:08:58] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant sharpness 8
+[20:09:05] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 8
+[20:09:08] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 8
+[20:09:10] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 8
+[20:09:13] [Server thread/INFO]: Darkanas1992013 issued server command: /ie enchant protection 8
+[20:10:23] [Server thread/INFO]: Darkanas1992013 issued server command: /spawn
+[20:11:40] [Server thread/INFO]: SHENAWY lost connection: Disconnected
+[20:11:40] [Server thread/INFO]: SHENAWY left the game
+[20:36:30] [Server thread/INFO]: Darkanas1992013 lost connection: Timed out
+[20:36:30] [Server thread/INFO]: Darkanas1992013 left the game
+[21:06:59] [User Authenticator #3/INFO]: UUID of player Darkanas1992013 is a2cf3d24-0943-379f-8d30-2f558aea3fdd
+[21:06:59] [Server thread/INFO]: Darkanas1992013 joined the game
+[21:06:59] [Server thread/INFO]: Darkanas1992013[/127.198.77.111:39423] logged in with entity id 513 at ([world]131.78728554290493, 61.0, -225.90570353898752)
+[21:08:18] [Server thread/INFO]: Darkanas1992013 issued server command: /reload
+[21:08:18] [Server thread/INFO]: [Darkanas1992013: Reloading!]
+[21:08:18] [Server thread/INFO]: Loaded 1470 recipes
+[21:08:18] [Server thread/INFO]: Loaded 1584 advancements
+[21:08:57] [Server thread/INFO]: Darkanas1992013 issued server command: /shopkeeper reload
+[21:08:57] [Server thread/INFO]: [Shopkeepers] Loading config.
+[21:08:57] [Server thread/INFO]: [Shopkeepers] Loading language file: language-en-default.yml
+[21:08:57] [Server thread/INFO]: [Shopkeepers] Registering defaults.
+[21:08:57] [Server thread/INFO]: [Shopkeepers] Loading the data of 15 shopkeepers ...
+[21:10:06] [Server thread/INFO]: [Darkanas1992013: Set own game mode to Creative Mode]
+[21:13:08] [Server thread/INFO]: Darkanas1992013 issued server command: //wand
+[21:15:22] [Server thread/INFO]: Darkanas1992013 issued server command: //set air
+[21:16:11] [Server thread/INFO]: Darkanas1992013 issued server command: /cm create blue
+[21:16:19] [Server thread/INFO]: Darkanas1992013 issued server command: /cm gui
+[21:17:20] [Server thread/INFO]: Darkanas1992013 issued server command: /cm gui
+[21:17:42] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[21:17:42] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[21:18:23] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[21:18:30] [Server thread/INFO]: Darkanas1992013 issued server command: /cm gui
+[21:18:39] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[21:18:39] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[21:18:54] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[21:19:27] [Server thread/INFO]: Darkanas1992013 issued server command: /rg create blue
+[21:19:30] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[21:19:43] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag blue
+[21:19:49] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags blue
+[21:20:44] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag block-break allow
+[21:20:53] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag blue block-break allow
+[21:21:00] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[21:21:00] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[21:21:00] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[21:21:11] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[21:23:12] [Server thread/INFO]: Darkanas1992013 issued server command: /rg del blue
+[21:23:29] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag mine block-break allow
+[21:23:30] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[21:23:36] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag blue block-break allow
+[21:23:58] [Server thread/INFO]: Darkanas1992013 issued server command: /rg define blue
+[21:24:00] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[21:24:06] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flags
+[21:24:57] [Server thread/INFO]: Darkanas1992013 issued server command: /rg flag blue block-break allow
+[21:25:00] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[21:25:06] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[21:25:06] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[21:33:58] [Server thread/INFO]: Darkanas1992013 issued server command: /rg setpriority blue 10
+[21:34:03] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[21:34:05] [Server thread/INFO]: Darkanas1992013 issued server command: /rg setpriority blue 10
+[21:34:30] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[21:34:31] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[21:34:31] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[21:35:28] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[21:35:42] [Server thread/INFO]: Darkanas1992013 issued server command: /lp group default permission set catamines.mine*
+[21:35:42] [luckperms-command-executor/INFO]: [LP] LOG > (Darkanas1992013) [G] (default)
+[21:35:42] [luckperms-command-executor/INFO]: [LP] LOG > permission set catamines.mine* true
+[21:35:47] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[21:35:47] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[21:36:02] [Server thread/INFO]: Darkanas1992013 issued server command: /cm gui
+[21:36:20] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[21:36:29] [Server thread/INFO]: Darkanas1992013 issued server command: /cm gui
+[21:39:32] [Server thread/INFO]: Darkanas1992013 issued server command: /lp group default permission set catamines.break true
+[21:39:32] [luckperms-command-executor/INFO]: [LP] LOG > (Darkanas1992013) [G] (default)
+[21:39:32] [luckperms-command-executor/INFO]: [LP] LOG > permission set catamines.break true
+[21:39:36] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[21:39:36] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[21:39:55] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[21:40:09] [Server thread/INFO]: Darkanas1992013 issued server command: /rg setpriority cole 10
+[21:40:13] [Server thread/INFO]: Darkanas1992013 issued server command: /rg setpriority coal 10
+[21:40:20] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[21:40:20] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[21:40:30] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[21:40:42] [Server thread/INFO]: Made Darkanas1992013 a server operator
+[21:41:21] [Server thread/INFO]: Darkanas1992013 issued server command: /rg define iron
+[21:41:30] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[21:41:30] [Server thread/INFO]: Darkanas1992013 issued server command: /rg setpriority iron 10
+[21:41:45] [Server thread/INFO]: Darkanas1992013 issued server command: /otp Darkanas1992013
+[21:41:51] [Server thread/INFO]: Darkanas1992013 issued server command: /otp Darkanas1992013
+[21:41:53] [Server thread/INFO]: Darkanas1992013 issued server command: /otp Darkanas1992013
+[21:42:00] [WorldGuard Region I/O/INFO]: [WorldGuard] Region data changes made in 'world' have been background saved
+[21:48:44] [User Authenticator #4/INFO]: UUID of player anas2013 is 4e59cd09-ac35-3fb3-8147-feda82a273b1
+[21:48:44] [Server thread/INFO]: Disconnecting anas2013 (/127.198.77.111:36723): You are not whitelisted on this server!
+[21:48:44] [Server thread/INFO]: anas2013 (/127.198.77.111:36723) lost connection: You are not whitelisted on this server!
+[21:48:45] [User Authenticator #4/INFO]: UUID of player anas2013 is 4e59cd09-ac35-3fb3-8147-feda82a273b1
+[21:48:45] [Server thread/INFO]: Disconnecting anas2013 (/127.198.77.111:46069): You are not whitelisted on this server!
+[21:48:45] [Server thread/INFO]: anas2013 (/127.198.77.111:46069) lost connection: You are not whitelisted on this server!
+[21:49:29] [User Authenticator #4/INFO]: UUID of player anas2013 is 4e59cd09-ac35-3fb3-8147-feda82a273b1
+[21:49:29] [Server thread/INFO]: Disconnecting anas2013 (/127.198.77.111:43721): You are not whitelisted on this server!
+[21:49:29] [Server thread/INFO]: anas2013 (/127.198.77.111:43721) lost connection: You are not whitelisted on this server!
+[21:49:32] [User Authenticator #4/INFO]: UUID of player anas2013 is 4e59cd09-ac35-3fb3-8147-feda82a273b1
+[21:49:32] [Server thread/INFO]: Disconnecting anas2013 (/127.198.77.111:33681): You are not whitelisted on this server!
+[21:49:32] [Server thread/INFO]: anas2013 (/127.198.77.111:33681) lost connection: You are not whitelisted on this server!
+[21:50:11] [User Authenticator #4/INFO]: UUID of player anas2013 is 4e59cd09-ac35-3fb3-8147-feda82a273b1
+[21:50:11] [Server thread/INFO]: Disconnecting anas2013 (/127.198.77.111:40325): You are not whitelisted on this server!
+[21:50:11] [Server thread/INFO]: anas2013 (/127.198.77.111:40325) lost connection: You are not whitelisted on this server!
+[21:50:13] [User Authenticator #4/INFO]: UUID of player anas2013 is 4e59cd09-ac35-3fb3-8147-feda82a273b1
+[21:50:13] [Server thread/INFO]: Disconnecting anas2013 (/127.198.77.111:56603): You are not whitelisted on this server!
+[21:50:13] [Server thread/INFO]: anas2013 (/127.198.77.111:56603) lost connection: You are not whitelisted on this server!
+[21:52:52] [Server thread/INFO]: Added anas2013 to the whitelist
+[21:52:58] [User Authenticator #5/INFO]: UUID of player anas2013 is 4e59cd09-ac35-3fb3-8147-feda82a273b1
+[21:52:59] [Server thread/INFO]: anas2013 joined the game
+[21:52:59] [Server thread/INFO]: anas2013[/127.198.77.111:49907] logged in with entity id 645 at ([world]1.337810337488408, 155.0, 3.7757597412083843)
+[21:53:16] [Server thread/INFO]: Darkanas1992013 issued server command: /tp anas2013
+[21:53:37] [Server thread/INFO]: Darkanas1992013 issued server command: /tp anas2013 Darkanas1992013
+[21:54:09] [Server thread/INFO]: Darkanas1992013 issued server command: /deop Darkanas1992013
+[21:54:09] [Server thread/INFO]: [Darkanas1992013: Made Darkanas1992013 no longer a server operator]
+[21:54:26] [Server thread/INFO]: Darkanas1992013 issued server command: /ie help
+[21:54:33] [Server thread/INFO]: Darkanas1992013 issued server command: /ie help 1
+[21:54:41] [Server thread/INFO]: Darkanas1992013 issued server command: /ie help 1
+[21:56:06] [Server thread/INFO]: Darkanas1992013 lost connection: Timed out
+[21:56:06] [Server thread/INFO]: Darkanas1992013 left the game
+[21:56:57] [Server thread/INFO]: Added SHENAWY to the whitelist
+[21:57:57] [Server thread/INFO]: anas2013 lost connection: Disconnected
+[21:57:57] [Server thread/INFO]: anas2013 left the game
+[22:21:56] [User Authenticator #6/INFO]: UUID of player bodo_dd is 2133e175-2a90-3ef9-b6c2-d3575af31bf2
+[22:21:56] [Server thread/INFO]: Disconnecting bodo_dd (/127.104.66.203:53045): You are not whitelisted on this server!
+[22:21:56] [Server thread/INFO]: bodo_dd (/127.104.66.203:53045) lost connection: You are not whitelisted on this server!

@@ -1,0 +1,49 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 166892,
+      "minecraft:walk_one_cm": 18782,
+      "minecraft:leave_game": 7,
+      "minecraft:damage_taken": 1662,
+      "minecraft:play_time": 230342,
+      "minecraft:open_shulker_box": 2,
+      "minecraft:jump": 294,
+      "minecraft:time_since_death": 166867,
+      "minecraft:open_enderchest": 3,
+      "minecraft:sprint_one_cm": 29496,
+      "minecraft:fall_one_cm": 37596,
+      "minecraft:total_world_time": 230342,
+      "minecraft:fly_one_cm": 88713,
+      "minecraft:interact_with_anvil": 1,
+      "minecraft:crouch_one_cm": 2950,
+      "minecraft:sneak_time": 800,
+      "minecraft:deaths": 1
+    },
+    "minecraft:mined": {
+      "minecraft:white_wool": 13,
+      "minecraft:redstone_lamp": 2,
+      "minecraft:quartz_block": 1,
+      "minecraft:cyan_concrete": 3,
+      "minecraft:lime_shulker_box": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:stone_pickaxe": 1,
+      "minecraft:white_concrete": 1,
+      "minecraft:white_wool": 8,
+      "minecraft:lime_shulker_box": 1,
+      "minecraft:diamond_pickaxe": 1,
+      "minecraft:redstone_lamp": 2,
+      "minecraft:quartz_block": 1
+    },
+    "minecraft:used": {
+      "minecraft:brown_concrete_powder": 1,
+      "minecraft:redstone_lamp": 2,
+      "minecraft:white_concrete": 1,
+      "minecraft:diamond_pickaxe": 4,
+      "minecraft:lime_shulker_box": 1,
+      "minecraft:quartz_block": 1,
+      "minecraft:white_wool": 17
+    }
+  },
+  "DataVersion": 4671
+}

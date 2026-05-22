@@ -1,0 +1,41 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.58.200.127
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1779280862678
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1779394300747
+  login: 1779392028092
+  kits:
+    mykit: 1779280266024
+money: '11'
+last-account-name: SHENAWY
+logoutlocation:
+  world: e7ead1a4-a771-4b22-b43b-8ed275684709
+  world-name: world
+  x: 129.69999998807907
+  y: 61.0
+  z: -223.53132746964653
+  yaw: -39.97564697265625
+  pitch: 9.450152397155762
+lastlocation:
+  world: e7ead1a4-a771-4b22-b43b-8ed275684709
+  world-name: world
+  x: 4.243724932823308
+  y: 154.0
+  z: 17.273930184774752
+  yaw: -91.05145263671875
+  pitch: 15.900142669677734

@@ -1,0 +1,1877 @@
+# This file is not intended to be manually modified! If you want to manually edit this file anyway, ensure that the server is not running currently and that you have prepared a backup of this file.
+
+data-version: 4|2|4671
+'1':
+  uniqueId: 82b9a016-bff2-44b9-8bbd-19be732a6be2
+  world: world
+  x: 131
+  y: 61
+  z: -225
+  yaw: 359.38358
+  type: admin
+  open: true
+  name: red
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:jungle
+    villagerLevel: 4
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:red_terracotta
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:red_terracotta
+        count: 32
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":6}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:red_terracotta
+        count: 12
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+    '3':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_axe
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":6}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:red_terracotta
+        count: 12
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+    '4':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":6}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:red_terracotta
+        count: 12
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+    '5':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_helmet
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:protection":6}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:red_terracotta
+        count: 6
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+    '6':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:protection":6}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:red_terracotta
+        count: 6
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+    '7':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_leggings
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:protection":6}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:red_terracotta
+        count: 6
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+    '8':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_boots
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:protection":6}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:red_terracotta
+        count: 6
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+  snapshots: []
+'4':
+  uniqueId: da7fff26-f24c-439c-bf16-5b28e4920954
+  world: world
+  x: -71
+  y: 106
+  z: -34
+  yaw: 204.28157
+  type: admin
+  open: true
+  name: ''
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:lime_glazed_terracotta
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:silk_touch":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:lime_glazed_terracotta
+        count: 32
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":6}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:lime_glazed_terracotta
+        count: 12
+        components:
+          minecraft:enchantments: '{"minecraft:silk_touch":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":5}'
+  snapshots: []
+'5':
+  uniqueId: 5850321d-bf3c-4c51-8661-33b95feb5c2f
+  world: world
+  x: -132
+  y: 60
+  z: -101
+  yaw: 180.0
+  type: admin
+  open: true
+  name: ''
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:yellow_glazed_terracotta
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:silk_touch":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:yellow_glazed_terracotta
+        count: 32
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":7}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":6}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:yellow_glazed_terracotta
+        count: 16
+        components:
+          minecraft:enchantments: '{"minecraft:silk_touch":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+  snapshots: []
+'6':
+  uniqueId: 4d010f64-a670-4a41-81d6-f2405d16fbf6
+  world: world
+  x: 5
+  y: 154
+  z: -17
+  yaw: 83.078674
+  type: admin
+  open: true
+  name: pickaxe
+  object:
+    type: villager
+    equipment:
+      HAND:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier6"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":5}'
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier2"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":1}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier1"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":4}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 4
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier3"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":2}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier2"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":1}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 5
+    '3':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier4"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier3"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":2}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 3
+    '4':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier5"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":4}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier4"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 5
+    '5':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier6"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":5}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_pickaxe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '{extra:["pickaxe_tier5"],text:""}'
+          minecraft:enchantments: '{"minecraft:efficiency":4}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 7
+    '6':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item2:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+    '7':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_axe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:sharpness":1}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond_axe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:sharpness":4}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 4
+    '8':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_axe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:sharpness":2}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_axe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:sharpness":1}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 5
+    '9':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_axe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:sharpness":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_axe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:sharpness":2}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 3
+    '10':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_axe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:sharpness":4}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_axe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:sharpness":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 5
+    '11':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_axe
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":5}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_axe
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:sharpness":4}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 7
+  snapshots: []
+'7':
+  uniqueId: 99582482-e3a3-4126-88ec-cad26c871cec
+  world: world
+  x: -5
+  y: 154
+  z: -17
+  yaw: 270.0
+  type: admin
+  open: true
+  name: armor
+  object:
+    type: villager
+    equipment:
+      HAND:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":4}'
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:diamond_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 1
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:diamond_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '"Diamond ChestplateE"'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 1
+    '3':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:diamond_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 1
+    '4':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:diamond_boots
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 1
+    '5':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":1}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 4
+    '6':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":1}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:custom_name: '"Diamond ChestplateE"'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 4
+    '7':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":1}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 4
+    '8':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_boots
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":1}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond_boots
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 4
+    '9':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item2:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+    '10':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":2}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":1}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '11':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":2}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":1}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '12':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":2}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":1}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '13':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_boots
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":2}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_boots
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":1}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '14':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":2}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 4
+    '15':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":2}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 4
+    '16':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":2}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 4
+    '17':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_boots
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_boots
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":2}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 4
+    '18':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item2:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+    '19':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":4}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 8
+    '20':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":4}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 8
+    '21':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":4}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 8
+    '22':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_boots
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":4}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_boots
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 8
+    '23':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item2:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+    '24':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":5}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_helmet
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":4}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 8
+    '25':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":5}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_chestplate
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":5}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 8
+    '26':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":5}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_leggings
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":5}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 8
+    '27':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_boots
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":5}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_boots
+        count: 1
+        components:
+          minecraft:repair_cost: '1'
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":5}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 8
+  snapshots: []
+'8':
+  uniqueId: 45f97fef-9599-4c6b-bee8-51972e3df2ab
+  world: world
+  x: 5
+  y: 154
+  z: 17
+  yaw: 84.93412
+  type: admin
+  open: true
+  name: compressed
+  object:
+    type: villager
+    equipment:
+      HAND:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 1
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 2
+      item1:
+        DataVersion: 4671
+        id: minecraft:coal
+        count: 16
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 3
+      item1:
+        DataVersion: 4671
+        id: minecraft:iron_ingot
+        count: 8
+    '3':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 5
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond
+        count: 3
+    '4':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 6
+      item1:
+        DataVersion: 4671
+        id: minecraft:emerald
+        count: 3
+    '5':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item2:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+    '6':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 2
+      item1:
+        DataVersion: 4671
+        id: minecraft:iron_ingot
+        count: 32
+    '7':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond
+        count: 16
+    '8':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 6
+      item1:
+        DataVersion: 4671
+        id: minecraft:emerald
+        count: 16
+    '9':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item2:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+    '10':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:iron_ingot
+        count: 64
+    '11':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 2
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond
+        count: 32
+    '12':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 3
+      item1:
+        DataVersion: 4671
+        id: minecraft:emerald
+        count: 32
+    '13':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+      item2:
+        DataVersion: 4671
+        id: minecraft:barrier
+        count: 1
+    '14':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond
+        count: 64
+    '15':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 2
+      item1:
+        DataVersion: 4671
+        id: minecraft:emerald
+        count: 64
+  snapshots: []
+'9':
+  uniqueId: 33c31cee-fcfb-4406-a018-516744b385e1
+  world: world
+  x: -5
+  y: 154
+  z: -29
+  yaw: 267.39294
+  type: admin
+  open: true
+  name: sword
+  object:
+    type: villager
+    equipment:
+      HAND:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":5}'
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":1}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:diamond_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":4}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 4
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":2}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":1}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 5
+    '3':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":2}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 3
+    '4':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":4}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":3}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 5
+    '5':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":5}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:netherite_sword
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:sharpness":4}'
+      item2:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 7
+  snapshots: []
+'10':
+  uniqueId: 5d1079f3-4c6a-4b7b-8289-f016b155957e
+  world: world
+  x: 5
+  y: 154
+  z: -29
+  yaw: 93.16427
+  type: admin
+  open: true
+  name: elytra
+  object:
+    type: villager
+    equipment:
+      HAND:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:protection":3}'
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:firework_rocket
+        count: 12
+      item1:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 3
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:firework_rocket
+        count: 12
+        components:
+          minecraft:fireworks: '{flight_duration:3b}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 2
+    '3':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 1
+    '4':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":1}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:gold_nugget
+        count: 3
+      item2:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+    '5':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":2}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 2
+      item2:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":1}'
+    '6':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 4
+      item2:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":2}'
+    '7':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":4}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:gold_ingot
+        count: 3
+      item2:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":3}'
+    '8':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":5}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:gold_block
+        count: 2
+      item2:
+        DataVersion: 4671
+        id: minecraft:elytra
+        count: 1
+        components:
+          minecraft:unbreakable: '{}'
+          minecraft:enchantments: '{"minecraft:protection":4}'
+  snapshots: []
+'11':
+  uniqueId: 3662e234-dc8c-4087-9fa1-d9f02de447fb
+  world: world
+  x: -5
+  y: 154
+  z: 17
+  yaw: 275.3334
+  type: admin
+  open: true
+  name: ''
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:shield
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 6
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:shield
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:unbreaking":2}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 10
+    '3':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:shield
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:mending":1,"minecraft:unbreaking":3}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 12
+    '4':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:shears
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 1
+    '5':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:shears
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":2}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 4
+    '6':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:shears
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:efficiency":4}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 8
+    '7':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:cobweb
+        count: 16
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 32
+  snapshots: []
+'12':
+  uniqueId: 51db721d-f846-4dd8-9c53-e0d1dd3e6d76
+  world: world
+  x: 5
+  y: 154
+  z: 29
+  yaw: 82.10631
+  type: admin
+  open: true
+  name: ''
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:potion
+        count: 1
+        components:
+          minecraft:potion_contents: '{potion:"minecraft:long_fire_resistance"}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:potion
+        count: 1
+        components:
+          minecraft:potion_contents: '{potion:"minecraft:swiftness"}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 4
+    '3':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:splash_potion
+        count: 1
+        components:
+          minecraft:potion_contents: '{potion:"minecraft:strong_healing"}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 8
+    '4':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:splash_potion
+        count: 1
+        components:
+          minecraft:potion_contents: '{potion:"minecraft:strong_regeneration"}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '5':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:splash_potion
+        count: 1
+        components:
+          minecraft:potion_contents: '{potion:"minecraft:slowness"}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 4
+    '6':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:splash_potion
+        count: 1
+        components:
+          minecraft:potion_contents: '{potion:"minecraft:strong_harming"}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 10
+    '7':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:splash_potion
+        count: 1
+        components:
+          minecraft:potion_contents: '{potion:"minecraft:strong_poison"}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 12
+  snapshots: []
+'13':
+  uniqueId: 7d6e18b4-2155-43d7-8598-847ba2012d51
+  world: world
+  x: -5
+  y: 154
+  z: 29
+  yaw: 285.17697
+  type: admin
+  open: true
+  name: ''
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '2':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:white_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '3':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:light_gray_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '4':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:gray_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '5':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:black_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '6':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:brown_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '7':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:red_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '8':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:orange_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '9':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:yellow_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '10':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:lime_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '11':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:green_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '12':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:light_blue_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '13':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:cyan_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '14':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:blue_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '15':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:purple_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '16':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:magenta_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+    '17':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:pink_shulker_box
+        count: 1
+      item1:
+        DataVersion: 4671
+        id: minecraft:raw_gold
+        count: 3
+  snapshots: []
+'14':
+  uniqueId: f05b25d4-3b8d-4461-92d4-9b546aec2acd
+  world: world
+  x: 131
+  y: 63
+  z: -116
+  yaw: 10.676964
+  type: admin
+  open: true
+  name: ''
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes: {}
+  snapshots: []
+'15':
+  uniqueId: ddff7e96-6d0b-41af-8174-a95f0bab42d7
+  world: world
+  x: 131
+  y: 102
+  z: -173
+  yaw: 358.69727
+  type: admin
+  open: true
+  name: ''
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        DataVersion: 4671
+        id: minecraft:blue_concrete
+        count: 1
+        components:
+          minecraft:enchantments: '{"minecraft:silk_touch":1}'
+          minecraft:tooltip_display: '{hidden_components:["minecraft:enchantments","minecraft:attribute_modifiers","minecraft:unbreakable","minecraft:can_break","minecraft:can_place_on","minecraft:block_entity_data","minecraft:block_state","minecraft:map_id","minecraft:painting/variant","minecraft:bees","minecraft:potion_contents","minecraft:bundle_contents","minecraft:tropical_fish/pattern","minecraft:pot_decorations","minecraft:firework_explosion","minecraft:fireworks","minecraft:instrument","minecraft:jukebox_playable","minecraft:charged_projectiles","minecraft:banner_patterns","minecraft:container","minecraft:written_book_content","minecraft:container_loot","minecraft:dyed_color","minecraft:trim","minecraft:stored_enchantments"]}'
+      item1:
+        DataVersion: 4671
+        id: minecraft:blue_concrete
+        count: 32
+  snapshots: []
+'16':
+  uniqueId: 9f1d807e-9f06-4c70-8205-552008c00415
+  world: world
+  x: 131
+  y: 137
+  z: -248
+  yaw: 11.106624
+  type: admin
+  open: true
+  name: ''
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes: {}
+  snapshots: []
+'17':
+  uniqueId: a8632fe9-86b9-45c8-a600-14161d0e7aa3
+  world: world
+  x: 132
+  y: 137
+  z: -98
+  yaw: 6.0920177
+  type: admin
+  open: true
+  name: ''
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 1
+  recipes: {}
+  snapshots: []

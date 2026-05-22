@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:white_concrete": 2,
+      "minecraft:quartz_block": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 4367,
+      "minecraft:walk_one_cm": 8075,
+      "minecraft:leave_game": 4,
+      "minecraft:play_time": 14688,
+      "minecraft:jump": 119,
+      "minecraft:time_since_death": 4338,
+      "minecraft:open_enderchest": 3,
+      "minecraft:sprint_one_cm": 10410,
+      "minecraft:fall_one_cm": 16875,
+      "minecraft:total_world_time": 14688,
+      "minecraft:fly_one_cm": 262472,
+      "minecraft:crouch_one_cm": 208,
+      "minecraft:sneak_time": 201,
+      "minecraft:deaths": 1
+    }
+  },
+  "DataVersion": 4671
+}

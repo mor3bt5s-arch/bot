@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:white_wool": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 5356,
+      "minecraft:time_since_rest": 2691,
+      "minecraft:fall_one_cm": 1894,
+      "minecraft:walk_one_cm": 2316,
+      "minecraft:total_world_time": 2691,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 12862,
+      "minecraft:play_time": 2691,
+      "minecraft:jump": 46,
+      "minecraft:time_since_death": 2691,
+      "minecraft:open_enderchest": 1
+    },
+    "minecraft:mined": {
+      "minecraft:white_wool": 1,
+      "minecraft:white_stained_glass": 1,
+      "minecraft:dark_oak_trapdoor": 1
+    },
+    "minecraft:used": {
+      "minecraft:white_wool": 1
+    }
+  },
+  "DataVersion": 4671
+}

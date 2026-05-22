@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:netherite_helmet": 1,
+      "minecraft:elytra": 63,
+      "minecraft:netherite_boots": 1,
+      "minecraft:netherite_chestplate": 63,
+      "minecraft:netherite_leggings": 1,
+      "minecraft:firework_rocket": 58
+    },
+    "minecraft:picked_up": {
+      "minecraft:netherite_pickaxe": 1,
+      "minecraft:firework_rocket": 64,
+      "minecraft:elytra": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 9137,
+      "minecraft:walk_one_cm": 18984,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_taken": 484,
+      "minecraft:damage_dealt": 221,
+      "minecraft:play_time": 9137,
+      "minecraft:open_shulker_box": 18,
+      "minecraft:jump": 132,
+      "minecraft:time_since_death": 9137,
+      "minecraft:aviate_one_cm": 376421,
+      "minecraft:sprint_one_cm": 27615,
+      "minecraft:fall_one_cm": 18425,
+      "minecraft:total_world_time": 9137,
+      "minecraft:fly_one_cm": 61396,
+      "minecraft:crouch_one_cm": 586,
+      "minecraft:sneak_time": 189
+    }
+  },
+  "DataVersion": 4671
+}

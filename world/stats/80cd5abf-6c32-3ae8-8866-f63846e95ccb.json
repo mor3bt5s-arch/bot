@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:warped_slab": 6,
+      "minecraft:crimson_slab": 4,
+      "minecraft:gray_wool": 6
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 30106,
+      "minecraft:walk_one_cm": 93555,
+      "minecraft:leave_game": 6,
+      "minecraft:damage_taken": 220,
+      "minecraft:play_time": 30106,
+      "minecraft:jump": 428,
+      "minecraft:time_since_death": 30106,
+      "minecraft:sprint_one_cm": 63999,
+      "minecraft:fall_one_cm": 38078,
+      "minecraft:total_world_time": 30106,
+      "minecraft:fly_one_cm": 1095082,
+      "minecraft:crouch_one_cm": 4854,
+      "minecraft:sneak_time": 2226
+    },
+    "minecraft:mined": {
+      "minecraft:gray_wool": 16,
+      "minecraft:warped_slab": 5,
+      "minecraft:crimson_slab": 3
+    },
+    "minecraft:used": {
+      "minecraft:gray_wool": 6,
+      "minecraft:cyan_terracotta": 16,
+      "minecraft:crimson_slab": 4,
+      "minecraft:warped_slab": 6
+    }
+  },
+  "DataVersion": 4671
+}

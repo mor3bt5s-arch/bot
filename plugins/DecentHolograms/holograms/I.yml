@@ -1,0 +1,13 @@
+location: world:122.202:63.843:-218.887
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: I
+    height: 3
+  
+  actions: {}

@@ -1,0 +1,52 @@
+Mine:
+  ==: de.c4t4lysm.catamines.utils.mine.mines.CuboidCataMine
+  name: grenn
+  region:
+    type: CUBOID
+    world: world
+    p1:
+      ==: org.bukkit.Location
+      world: world
+      x: -83.0
+      y: 106.0
+      z: -12.0
+      pitch: 0.0
+      yaw: 0.0
+    p2:
+      ==: org.bukkit.Location
+      world: world
+      x: -76.0
+      y: 110.0
+      z: -5.0
+      pitch: 0.0
+      yaw: 0.0
+  composition:
+  - block: minecraft:lime_glazed_terracotta
+    chance: 100.0
+    addLootTable: false
+    lootTable: []
+  resetMode: TIME
+  resetDelay: 30
+  countdown: 28
+  resetPercentage: 0.0
+  replaceMode: false
+  teleportPlayers: false
+  teleportPlayersToResetLocation: false
+  isStopped: false
+  warn:
+    warnHotbar: true
+    warnHotbarMessage: default
+    enableWarn: false
+    warnGlobal: false
+    warnMessage: default
+    resetMessage: default
+    warnSeconds:
+    - 600
+    - 300
+    - 60
+    - 20
+    - 5
+    warnDistance: 5
+  minEfficiencyLvl: 5
+  teleportLocation: null
+  teleportResetLocation: null

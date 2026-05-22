@@ -1,0 +1,31 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 41.42.204.68
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1779108669077
+  login: 1779108542222
+money: '0'
+last-account-name: pixel_gamez
+logoutlocation:
+  world: e7ead1a4-a771-4b22-b43b-8ed275684709
+  world-name: world
+  x: -0.1404425213071591
+  y: -4.0
+  z: -191.6787165334845
+  yaw: -157.4449462890625
+  pitch: 45.692352294921875

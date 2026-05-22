@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:wooden_axe": 1,
+      "minecraft:light": 1
+    },
+    "minecraft:used": {
+      "minecraft:wooden_axe": 6,
+      "minecraft:ender_chest": 1,
+      "minecraft:light": 101,
+      "minecraft:jungle_log": 30
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 67153,
+      "minecraft:walk_one_cm": 32362,
+      "minecraft:leave_game": 8,
+      "minecraft:play_time": 67153,
+      "minecraft:damage_dealt": 272,
+      "minecraft:jump": 288,
+      "minecraft:time_since_death": 67153,
+      "minecraft:drop": 2,
+      "minecraft:open_enderchest": 21,
+      "minecraft:sprint_one_cm": 39206,
+      "minecraft:fall_one_cm": 28944,
+      "minecraft:total_world_time": 67153,
+      "minecraft:fly_one_cm": 687836,
+      "minecraft:crouch_one_cm": 345,
+      "minecraft:sneak_time": 1101
+    },
+    "minecraft:picked_up": {
+      "minecraft:wooden_axe": 1,
+      "minecraft:light": 1
+    }
+  },
+  "DataVersion": 4671
+}
